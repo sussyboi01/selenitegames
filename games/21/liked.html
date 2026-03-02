@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Favorites</title>
+    <script src="/js/all.min.js" async type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+    <link rel=”canonical” href=”https://webosu.online/”/>
+    <meta name="description" content="Take a look at all your favorite beatmaps on webosu!">
+    <link rel="icon" href="img/favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/picnic.min.css">
+    <link rel="stylesheet"href="css/main.css">
+    <link rel="stylesheet"href="css/font.css">
+    
+    
+    <style type="text/css">@font-face {font-family:Comfortaa;font-style:normal;font-weight:300 700;src:url(/cf-fonts/v/comfortaa/5.0.18/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Comfortaa;font-style:normal;font-weight:300 700;src:url(/cf-fonts/v/comfortaa/5.0.18/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Comfortaa;font-style:normal;font-weight:300 700;src:url(/cf-fonts/v/comfortaa/5.0.18/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Comfortaa;font-style:normal;font-weight:300 700;src:url(/cf-fonts/v/comfortaa/5.0.18/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Comfortaa;font-style:normal;font-weight:300 700;src:url(/cf-fonts/v/comfortaa/5.0.18/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Comfortaa;font-style:normal;font-weight:300 700;src:url(/cf-fonts/v/comfortaa/5.0.18/greek/wght/normal.woff2);unicode-range:U+0370-03FF;font-display:swap;}</style>
+    <script src="js/launchgame.js" type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+    <script src="js/downloader.js" type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+    <script src="js/addbeatmaplist.js" type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+    <script src="js/settings.js" type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+    <script src="js/jsloader.js" type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+    <script src="js\lib\localforage.min.js" type="9b6aceb2815d24f7a18cacc7-text/javascript"></script>
+<script type="9b6aceb2815d24f7a18cacc7-text/javascript">console.log('localforage is: ', localforage);</script>
+</head>
+<body>
+    <div class="game-area" id="game-area" hidden>
+    </div>
+    <div class="pause-menu" id="pause-menu" hidden>
+        <div class="paused-title">Paused</div>
+        <div class="button-list">
+            <div class="pausebutton continue" id="pausebtn-continue">
+                <div class="inner">Continue</div>
+            </div>
+            <div class="pausebutton retry" id="pausebtn-retry">
+                <div class="inner">Retry</div>
+            </div>
+            <div class="pausebutton quit" id="pausebtn-quit">
+                <div class="inner">Quit</div>
+            </div>
+        </div>
+    </div>
+    <!--Nav Bar-->
+    <nav id="main-nav">
+        <div class="nav-link">
+            <a href="index.html" class="brand">webosu!</a>
+            <a href="new.html" class="pseudo button">New</a>
+            <a href="hot.html" class="pseudo button">Popular</a>
+            <a href="browse.html" class="pseudo button">Browse</a>
+        </div>
+        <div class="nav-search">
+            <form action="search.html">
+                <container id="searchbar" class="searchbar">
+                    <input type="text" name="q" placeholder="Seach for beatmap or enter a Set ID" />
+                </container>
+            </form>
+        </div>
+        <div class="nav-tool">
+            <a href="liked.html" class="pseudo button">Favorites</a>
+            <a href="settings.html" class="pseudo button">Settings</a>
+            <input type="username" id="userreg" placeholder="Type your name" />
+        </div>
+    </nav>
+    <div class="main-page" id="main-page">
+        <div class="main-content">
+            <div class="announcement">
+                To save the username just type it in the top right & press enter! Join the <a href="https://discord.gg/v7wBtSdYzx">Discord</a> and share your scores!
+            </div>
+            <div class="announcement">
+                Thank you so much to everyone who has been involved with webosu!, especially Lemres who has kept this ship afloat for like 2 years while I did nothing lol
+            </div>
+            <br>
+            <div class="beatmap-list" id="beatmap-list">
+                <!-- to be filled in script -->
+            </div>
+            <!-- <div class="side-panel">to be activated in script</div> -->
+            <div class="statuslines" id="statuslines">
+                <div class="progress" id="script-progress">
+                    Scripts
+                    <div class="lds-dual-ring"></div>
+                </div>
+                <div class="progress" id="skin-progress">
+                    Skin
+                    <div class="lds-dual-ring"></div>
+                </div>
+                <div class="progress" id="sound-progress">
+                    Hitsounds
+                    <div class="lds-dual-ring"></div>
+                </div>
+            </div>
+        </div>
+        <!--Footer-->
+        <footer>
+            <div class="footer">
+                <div class="footer-infos">
+                    <span class="footer-info">Join the <a href="https://discord.gg/v7wBtSdYzx">Discord server</a>!</span>
+                    <span class="footer-info">Beatmap Mirror <a href="/osu/">Mino</a></span>
+                    <span class="footer-info">Source code: <a href="https://github.com/BlaNKtext/webosu">Github></a></span>
+                </div>
+            </div>
+        </footer>
+        <script type="9b6aceb2815d24f7a18cacc7-text/javascript">
+//Make enter work
+    var input = document.getElementById("userreg");
+        input.addEventListener("keypress", function(event) {
+            if (event.key === "Enter") {
+        event.preventDefault();
+        saveUser();
+        }
+    }); 
+    //Store username in localstorage
+function saveUser( name ) {
+    var player = document.getElementById('userreg').value;
+    document.cookie = 'username=' + player;
+    console.log('Username saved!');
+    }
+            if (window.localforage) {
+                window.localforage.getItem("likedsidset", function (err, val) {
+                    if (err) {
+                        alert("Error loading liked beatmap list");
+                        return;
+                    }
+                    if (val && val.size) {
+                        function addlist(startOffset, maxLength) {
+                            list = Array.from(val);
+                            list.length = Math.min(list.length, startOffset + maxLength)
+                            addBeatmapSids(list);
+                        }
+                        addlist(0, 1000);
+                        let cur = 1000;
+                    } else {
+                        document.getElementById("beatmap-list").innerText =
+                            "You haven't favorited any Beatmaps yet! Click on the heart in the lower right corner of the Beatmap to favorite it!";
+                    }
+                });
+            } else {
+                alert("Oh no, localforage isn't supported on this browser")
+            }
+        </script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="9b6aceb2815d24f7a18cacc7-|49" defer></script></body>
+</html>

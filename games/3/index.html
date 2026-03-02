@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+       
+<head>
+        <title>Untitled Goose Game</title>
+        <meta 
+                charset="UTF-8">
+        <meta 
+                name="viewport" 
+                content="width=device-width, initial-scale=1.0">
+        <meta 
+                name="title" 
+                content="webport.ing | Untitled Goose Game"">
+        <meta 
+                name="description" 
+                content="A webport of Untitled Goose Game!">
+        
+            
+        <style type="text/css">@font-face {font-family:DM Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/dm-sans/5.0.18/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:DM Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/dm-sans/5.0.18/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:DM Sans;font-style:normal;font-weight:500;src:url(/cf-fonts/v/dm-sans/5.0.18/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:DM Sans;font-style:normal;font-weight:500;src:url(/cf-fonts/v/dm-sans/5.0.18/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:DM Sans;font-style:normal;font-weight:700;src:url(/cf-fonts/v/dm-sans/5.0.18/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:DM Sans;font-style:normal;font-weight:700;src:url(/cf-fonts/v/dm-sans/5.0.18/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+        <link   
+                rel="icon" 
+                type="image/png" 
+                href="goose.png">
+</head>
+<style>
+                html, body {
+                        width: 100%;
+                        height: 100%;
+                        margin: 0;
+                        padding: 0;
+                        overflow: hidden; 
+                        background-color: #3a6bd4;
+                }
+                #game-container {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background: #3a6bd4;
+                }
+                #unity-canvas {
+                        width: 100%;
+                        height: 100%;
+                        display: block;
+                }
+                #loading {
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        transform: translate(-50%, -50%);
+                        font-family: "Transport New Heavy", "Transport New", Arial, sans-serif;
+                        font-size: 80px;
+                        font-weight: 900;
+                        text-transform: uppercase;
+                        text-align: center;
+                        width: 90%;
+                        color: white;
+                        line-height: 0.9;
+                        pointer-events: none;
+                        text-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+                        z-index: 10;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                }
+                #loading img {
+                        width: 300px; 
+                        height: auto;
+                        margin-bottom: 20px;
+                        display: block;
+                }
+</style>
+<body>
+        <main>
+                <div id="game-container">
+                        <canvas id="unity-canvas" tabindex="-1"></canvas>
+                        <div id="loading">
+                                <img src="goose.png" alt="Goose Icon">
+                                <span>UNTITLED GOOSE GAME</span>
+                        </div>
+                </div>
+        </main>
+       
+        <script type="b933942a0ca5add32d9ebb24-text/javascript">
+                async function mergeFiles(basePath, parts) {
+                        const chunks = [];
+                        for (let i = 1; i <= parts; i++) {
+                                const response = await fetch(`${basePath}.part${i}`);
+                                if (!response.ok) throw new Error(`Part ${i} missing`);
+                                chunks.push(await response.arrayBuffer());
+                        }
+                        return new Blob(chunks);
+                }
+                async function init() {
+                        try {
+                                const dataBlob = await mergeFiles('Build/Untitled Goose Game.data', 4);
+                                const wasmBlob = await mergeFiles('Build/Untitled Goose Game.wasm', 2);
+                                const dataUrl = URL.createObjectURL(dataBlob);
+                                const wasmUrl = URL.createObjectURL(new Blob([wasmBlob], { type: 'application/wasm' }));
+                                createUnityInstance(document.querySelector("#unity-canvas"), {
+                                        dataUrl: dataUrl,
+                                        frameworkUrl: "Build/Untitled Goose Game.framework.js",
+                                        codeUrl: wasmUrl,
+                                        streamingAssetsUrl: "StreamingAssets",
+                                        companyName: "House House _ Bog",
+                                        productName: "Untitled Goose Game",
+                                        productVersion: "0.2",
+                                }).then(() => {
+                                        document.getElementById('loading').style.display = 'none';
+                                });
+                        } catch (e) {
+                                console.error(e);
+                                document.getElementById('loading').innerHTML = "Failed loading.";
+                                document.getElementById('loading').style.fontSize = "40px";
+                        }
+                }
+                const loaderScript = document.createElement('script');
+                loaderScript.src = 'Build/Untitled Goose Game.loader.js';
+                loaderScript.onload = init;
+                document.body.appendChild(loaderScript);
+        </script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="b933942a0ca5add32d9ebb24-|49" defer></script></body>
+</html>

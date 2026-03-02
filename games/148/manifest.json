@@ -1,0 +1,13 @@
+{
+    "name": "Slime Rancher",
+    "short_name": "Slime Rancher",
+    "start_url": ".",
+    "display": "fullscreen",
+    "background_color": "black",
+    "description": "Slime Rancher is the tale of Beatrix LeBeau, a plucky, young rancher who sets out for a life a thousand light years away from Earth on the 'Far, Far Range' where she tries her hand at making a living wrangling slimes. With a can-do attitude, plenty of grit, and her trusty vacpack, Beatrix attempts to stake a claim, amass a fortune, and avoid the continual peril that looms from the rolling, jiggling avalanche of slimes around every corner.",
+    "icons": [{
+      "src": "pink.png",
+      "sizes": "300x281",
+      "type": "image/png"
+    }]
+  }

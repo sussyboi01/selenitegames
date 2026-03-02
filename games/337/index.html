@@ -1,0 +1,28 @@
+<html>
+  <head>
+
+<script src="/js/all.min.js" async type="308cdc019cedbf55012ca614-text/javascript"></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>13 Days In Hell</title>
+    <style>html{background-color:#000;}</style>
+  </head>
+  <body>
+    <div id="ruffle" width="100%" height="100%"></div>
+    <script src="https://unpkg.com/@ruffle-rs/ruffle" type="308cdc019cedbf55012ca614-text/javascript"></script>
+    <script type="308cdc019cedbf55012ca614-text/javascript">
+      window.RufflePlayer = window.RufflePlayer || {};
+      window.addEventListener("load", (event) => {
+        const ruffle = window.RufflePlayer.newest();
+        const player = ruffle.createPlayer();
+        const container = document.getElementById("ruffle");
+        player.id = "player";
+        player.style.width = "100%";
+        player.style.height = "100%";
+        container.appendChild(player);
+        player.load("13-days-in-hell.swf");
+      });
+    </script>
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="308cdc019cedbf55012ca614-|49" defer></script></body>
+</html>

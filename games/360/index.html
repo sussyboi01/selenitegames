@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Turbo Racing 3</title>
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script src="TemplateData/UnityProgress.js" type="89c00c1292a5bf8067e994cd-text/javascript"></script>
+    <script src="/js/all.min.js" async type="89c00c1292a5bf8067e994cd-text/javascript"></script>
+	<script type="89c00c1292a5bf8067e994cd-text/javascript">
+	function InitLanguage(){
+		SendMessage ('MiniclipApiManager', 'MAPI_InitLanguage', 'en');
+	}
+	function InitMiniclipApi(){
+		SendMessage ('MiniclipApiManager', 'MAPI_Ready', '');
+	}
+	function SaveHighscore(score, level, levelName, screenshot){SendMessage ('MiniclipApiManager', 'MAPI_Enabled', 'true');}
+	function ShowHighscores(level, levelName, screenshot){SendMessage ('MiniclipApiManager', 'MAPI_HighscoresClose', 'true');}
+	</script>
+
+  </head>
+  <body class="template">
+    <div class="template-wrap clear">
+      <canvas class="emscripten" id="canvas" oncontextmenu="if (!window.__cfRLUnblockHandlers) return false; event.preventDefault()" height="510px" width="680px" tabindex="1" data-cf-modified-89c00c1292a5bf8067e994cd-=""></canvas>
+    </div>
+    <script type="89c00c1292a5bf8067e994cd-text/javascript">
+  var Module = {
+    TOTAL_MEMORY: 268435456,
+    errorhandler: function(err, url, line){alert('Error while loading game. Update your browser and try again. If error still exist, try play in another browser.'); return true;},
+    compatibilitycheck: null,
+    dataUrl: "Release/WebGL.datagz",
+    codeUrl: "Release/WebGL.jsgz",
+    memUrl: "Release/WebGL.memgz",
+  };
+</script>
+<script src="Release/UnityLoader.js" type="89c00c1292a5bf8067e994cd-text/javascript"></script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="89c00c1292a5bf8067e994cd-|49" defer></script></body>
+</html>

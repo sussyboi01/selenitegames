@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+  <script src="/js/all.min.js" async type="1ba629fe94919149dfb48908-text/javascript"></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Unity WebGL Player | Raft</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script src="TemplateData/UnityProgress.js" type="1ba629fe94919149dfb48908-text/javascript"></script>  
+    <script src="Build/UnityLoader.js" type="1ba629fe94919149dfb48908-text/javascript"></script>
+    <script type="1ba629fe94919149dfb48908-text/javascript">
+      var gameInstance = UnityLoader.instantiate("gameContainer", "Build/Raft-WEBGL.json", {onProgress: UnityProgress});
+    </script>
+  </head>
+  <body>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+      #gameContainer {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+        display: block;
+      }
+      .webgl-content {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    <div class="webgl-content">
+      <div id="gameContainer"></div>
+      <div class="footer">
+        <div class="webgl-logo"></div>
+        <div class="fullscreen" onclick="if (!window.__cfRLUnblockHandlers) return false; gameInstance.SetFullscreen(1)" data-cf-modified-1ba629fe94919149dfb48908-=""></div>
+        <div class="title">Raft</div>
+      </div>
+    </div>
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="1ba629fe94919149dfb48908-|49" defer></script></body>
+</html>

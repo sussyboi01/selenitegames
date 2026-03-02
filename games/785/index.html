@@ -1,0 +1,28 @@
+<html>
+  <head>
+
+<script src="/js/all.min.js" async type="836a276736dfe13d8a84ee8b-text/javascript"></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neon Rider</title>
+    <style>html{background-color:#000;}</style>
+  </head>
+  <body>
+    <div id="ruffle" width="100%" height="100%"></div>
+    <script src="https://unpkg.com/@ruffle-rs/ruffle" type="836a276736dfe13d8a84ee8b-text/javascript"></script>
+    <script type="836a276736dfe13d8a84ee8b-text/javascript">
+      window.RufflePlayer = window.RufflePlayer || {};
+      window.addEventListener("load", (event) => {
+        const ruffle = window.RufflePlayer.newest();
+        const player = ruffle.createPlayer();
+        const container = document.getElementById("ruffle");
+        player.id = "player";
+        player.style.width = "100%";
+        player.style.height = "100%";
+        container.appendChild(player);
+        player.load("neon-rider-53469cba.swf");
+      });
+    </script>
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="836a276736dfe13d8a84ee8b-|49" defer></script></body>
+</html>

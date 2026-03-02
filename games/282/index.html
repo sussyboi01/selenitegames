@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf8">
+    <title>Two Ball 3D Unblocked</title>
+    <script src="/js/all.min.js" async type="23adeda2244b227d61c05f22-text/javascript"></script>
+    <link rel="shortcut icon" href="unity/favicon.ico">
+    <link rel="stylesheet" href="unity/style.css">
+    <script type="23adeda2244b227d61c05f22-text/javascript">
+        window.open = function (url, windowName, windowFeatures) {
+            //window.open caught!
+            console.log("--fx--window.open--", url, windowName, windowFeatures);
+            return false;
+        };
+    </script>
+    <script src="unity/dummy.js" type="23adeda2244b227d61c05f22-text/javascript"></script>
+    <script src="unity/unity-mod.js" type="23adeda2244b227d61c05f22-text/javascript"></script>
+    <script src="unity/UnityProgress.js" type="23adeda2244b227d61c05f22-text/javascript"></script>
+    <script src="Build/UnityLoader.js" type="23adeda2244b227d61c05f22-text/javascript"></script>
+    <script type="23adeda2244b227d61c05f22-text/javascript">
+      var gameInstance = UnityLoader.instantiate(
+        "gameContainer",
+        "Build/TwoBall3D.json",
+        {
+            onProgress: UnityProgress,Module:{
+                onRuntimeInitialized: function() {
+                    UnityProgress(gameInstance, "complete")
+                }
+            }
+        });
+    </script>
+</head>
+<body style="overflow:hidden; margin:0; padding:0;">
+    <div id="gameView" class="webgl-content" style="position: absolute; width: 100%; height: 100%; margin: 0px; padding:0px;">
+        <div id="gameContainer" style="width: 100%; height: 100%; margin: 0px; padding:0px;"></div>
+    </div>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="23adeda2244b227d61c05f22-|49" defer></script></body>
+</html>

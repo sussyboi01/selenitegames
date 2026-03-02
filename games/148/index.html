@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+<head>
+        <script src="/js/all.min.js" async type="b653f62c70c9374acca1517c-text/javascript"></script>
+    <meta charset="utf-8">
+    <meta property="og:type" content="website">
+    <link rel="manifest" href="manifest.json">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Slime Rancher Decompiled v0.2.1</title>
+    <meta property="og:title" content="Slime Rancher Decompiled | Snubby">
+    <meta property="og:image" content="https://dev.snubby.top/pink.png">
+    <meta name="description"
+        content="A working game of Slime Rancher v0.2.1 on the browser! Still work in progress.. | Snubby">
+    <meta property="og:description"
+        content="A working game of Slime Rancher v0.2.1 on the browser! Still work in progress.. | Snubby">
+    <meta name="keywords"
+        content="snubby.jpg, snubby, snubs, slime rancher, slime, web, html5, rancher, chromebook, slimerancher, unity">
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script type="b653f62c70c9374acca1517c-text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.0/jquery.min.js"></script>
+    <script src="TemplateData/UnityProgress.javascript" type="b653f62c70c9374acca1517c-text/javascript"></script>
+    <script src="Build/UnityLoader.js" type="b653f62c70c9374acca1517c-text/javascript"></script>
+    <script src="mobile-controls.js" type="b653f62c70c9374acca1517c-text/javascript"></script>
+    <script src="dev.js" type="b653f62c70c9374acca1517c-text/javascript"></script>
+    <style type="text/css">@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/hebrew/wght/normal.woff2);unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/greek/wght/normal.woff2);unicode-range:U+0370-03FF;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:400;src:url(/cf-fonts/v/open-sans/5.0.20/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/hebrew/wght/normal.woff2);unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Open Sans;font-style:normal;font-weight:600;src:url(/cf-fonts/v/open-sans/5.0.20/greek/wght/normal.woff2);unicode-range:U+0370-03FF;font-display:swap;}</style>
+    <script type="b653f62c70c9374acca1517c-text/javascript">
+        var gameInstance = UnityLoader.instantiate("gameContainer", "Build/slimeBUILDS.json", {
+            onProgress: UnityProgress
+        });
+    </script>
+</head>
+
+<body>
+    <!--If you are cool-->
+    <div id="cool" style="display: none;">
+        <img style="position: absolute; z-index: 2; right: 0;" height="100" width="350" src="advancement.png">
+    </div>
+    <!------------------->
+    <div class="webgl-content">
+        <div class="bg">
+            <img class="bg" src="loading_bg.png"
+                style="width: 100%; height: 100%; padding: 0px; margin: 0px; border: 0px; position: absolute;">
+        </div>
+        <div id="gameContainer" style="width: 960px; height: 600px"></div>
+    </div>
+    <div class="snubs">
+        <a href="Slimerancher_OFFLINEBUILD.html" target="_blank" download>Download Offline Build!</a>
+        <br>
+        <a href="archive/">View Archive</a>
+    </div>
+    <script src="TemplateData/responsive.javascript" type="b653f62c70c9374acca1517c-text/javascript"></script>
+<script src="checktimes.js" type="b653f62c70c9374acca1517c-text/javascript"></script>
+<script type="b653f62c70c9374acca1517c-text/javascript">
+    async function RunExport() {
+        const openDB = (name) => new Promise((res, rej) => {
+            const r = indexedDB.open(name);
+            r.onsuccess = () => res(r.result);
+            r.onerror = () => rej(r.error);
+        });
+        const b64FromBytes = (u8) => {
+            let s = "";
+            for (let i = 0; i < u8.length; i++) s += String.fromCharCode(u8[i]);
+            return btoa(s);
+        };
+        const downloadJSON = (obj, filename) => {
+            const b = new Blob([JSON.stringify(obj, null, 2)], {
+                type: "application/json"
+            });
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(b);
+            a.download = filename;
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(a.href), 0);
+        };
+
+        try {
+            let db;
+            try {
+                db = await openDB("/idbfs");
+            } catch {
+                db = await openDB("idbfs");
+            }
+            if (!db.objectStoreNames.contains("FILE_DATA")) {
+                alert("[Snub Export] No FILE_DATA store found.");
+                return;
+            }
+
+            const entries = await new Promise((resolve, reject) => {
+                const out = {},
+                    tx = db.transaction("FILE_DATA", "readonly"),
+                    st = tx.objectStore("FILE_DATA");
+                const c = st.openCursor();
+                c.onerror = () => reject(c.error);
+                c.onsuccess = e => {
+                    const cur = e.target.result;
+                    if (!cur) {
+                        resolve(out);
+                        return;
+                    }
+                    const key = cur.key,
+                        val = cur.value || {};
+                    const rec = {};
+                    if ("timestamp" in val) rec.timestamp = val.timestamp;
+                    if ("mode" in val) rec.mode = val.mode;
+                    const u8 = val.contents instanceof Uint8Array ? val.contents :
+                        (val.contents && val.contents.buffer) ? new Uint8Array(val.contents) :
+                        new Uint8Array();
+                    rec.contents_b64 = b64FromBytes(u8);
+                    out[key] = rec;
+                    cur.continue();
+                };
+            });
+
+            const archive = {
+                db: "/idbfs",
+                store: "FILE_DATA",
+                exportedAt: new Date().toISOString(),
+                count: Object.keys(entries).length,
+                entries
+            };
+            downloadJSON(archive, "slime-rancher-saves.json");
+        } catch (e) {
+            console.error(e);
+            alert("[Snub Export] Failed: " + (e?.message || e));
+        }
+    }
+
+    async function RunImport() {
+        const openDB = (name) => new Promise((res, rej) => {
+            const r = indexedDB.open(name);
+            r.onsuccess = () => res(r.result);
+            r.onerror = () => rej(r.error);
+        });
+        const bytesFromB64 = (b64) => {
+            const bin = atob(b64);
+            const u8 = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+            return u8;
+        };
+
+        try {
+            const pick = document.createElement("input");
+            pick.type = "file";
+            pick.accept = ".json";
+            pick.onchange = async () => {
+                const file = pick.files?.[0];
+                if (!file) return;
+                let data;
+                try {
+                    data = JSON.parse(await file.text());
+                } catch {
+                    alert("[Snub Import] Invalid JSON.");
+                    return;
+                }
+                if (!data || typeof data.entries !== "object") {
+                    alert("[Snub Import] Bad archive format.");
+                    return;
+                }
+
+                let db;
+                try {
+                    db = await openDB("/idbfs");
+                } catch {
+                    db = await openDB("idbfs");
+                }
+                if (!db.objectStoreNames.contains("FILE_DATA")) {
+                    alert("[Snub Import] No FILE_DATA store found.");
+                    return;
+                }
+
+                await new Promise((resolve, reject) => {
+                    const tx = db.transaction("FILE_DATA", "readwrite");
+                    const st = tx.objectStore("FILE_DATA");
+                    const req = st.clear();
+                    req.onsuccess = () => resolve();
+                    req.onerror = () => reject(req.error);
+                });
+
+                await new Promise((resolve, reject) => {
+                    const tx = db.transaction("FILE_DATA", "readwrite"),
+                        st = tx.objectStore("FILE_DATA");
+                    try {
+                        for (const [key, rec] of Object.entries(data.entries)) {
+                            st.put({
+                                timestamp: new Date(),
+                                mode: rec.mode ?? 0,
+                                contents: rec.contents_b64 ? bytesFromB64(rec
+                                    .contents_b64) : new Uint8Array()
+                            }, key);
+                        }
+                    } catch (err) {
+                        reject(err);
+                        return;
+                    }
+                    tx.oncomplete = () => resolve();
+                    tx.onerror = () => reject(tx.error);
+                });
+
+                location.reload();
+            };
+            pick.click();
+        } catch (e) {
+            console.error(e);
+            alert("[Snub Import] Failed: " + (e?.message || e));
+        }
+    }
+</script>
+<script type="b653f62c70c9374acca1517c-text/javascript">if(window!==window.top)document.querySelectorAll(".snubs").forEach(e=>e.style.display="none");</script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="b653f62c70c9374acca1517c-|49" defer></script></html>
